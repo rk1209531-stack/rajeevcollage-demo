@@ -1,4 +1,4 @@
 # rajeevcollage-demo
 this is my first git repository
 <br>
-author - rajeev tiwari
+author - rajeev (kumar)
